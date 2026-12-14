@@ -24,9 +24,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 
 ## The project in one sentence
 
-_What is your product concept, who is it for, and what's the single bet you're making?_
-
-___
+**StreamLine Spotlight** is a curated "worth your evening" row for quality-seeking subscribers. The single bet: a curated pick shortens the decision enough to raise browse-to-play conversion without raising churn. _(Working assumption; to be validated with the interviews in `02-discovery/interview-guide.md`.)_
 
 ## How to submit
 
@@ -43,7 +41,8 @@ pm-final-project/
 │   └── problem-hook.md                    ← M1 lab 2: problem hook + value prop ★ Deliverable 1
 ├── 02-discovery/
 │   ├── ai-synthesis.md                    ← M2 lab 1: product health & insights summary
-│   └── competitive-and-journey.md         ← M2 lab 2: workaround + journey map ★ Deliverable 2
+│   ├── competitive-and-journey.md         ← M2 lab 2: workaround + journey map ★ Deliverable 2
+│   └── interview-guide.md                 ← research guide for collecting real evidence
 ├── 03-analytics/
 │   └── hypothesis-and-metrics.md          ← M3: hypothesis + success metrics ★ Deliverable 3
 ├── 04-roadmap/
@@ -52,5 +51,6 @@ pm-final-project/
 ├── 05-experimentation/
 │   └── experimentation-plan.md            ← M5: experimentation plan          ★ Deliverable 5
 └── 06-launch/
-    └── gtm-and-dashboard.md               ← M6: GTM plan + success dashboard  ★ Deliverable 6
+    ├── gtm-and-dashboard.md               ← M6: GTM plan + success dashboard  ★ Deliverable 6
+    └── individual-insights.md             ← M6: personal reflection (reflection)
 ```
