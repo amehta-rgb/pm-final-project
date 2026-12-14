@@ -1,11 +1,11 @@
 # Hypothesis & Success Metrics
 
 > **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md` — part of your submission.
-> **DRAFT.** Built from `01-product-thinking/problem-hook.md`. Items in `[brackets]` need your own evidence or decisions before submission. No numbers here come from research yet.
+> **ASSUMED VALUES.** This file uses working assumptions, not measured data. Every value marked `ASSUMED` must be replaced with real figures from the interview study (`02-discovery/interview-guide.md`) and a real baseline before submission. Do not present these numbers as evidence.
 
 ## Finalized product hypothesis
 
-> Based on [qualitative evidence: e.g., N interviews / support tickets / survey responses showing quality-seeking viewers browsing off-platform to decide what to watch], I believe that [a curated Spotlight surface that answers "what's worth my evening?"] for [quality-seeking viewers, defined as: e.g., subscribers who open the app at least 3 times a week and start fewer than 1 title per week] will result in [more of their sessions ending in a play], as measured by a [X%] change in [browse-to-play conversion: share of sessions with a title started within 5 minutes of opening the app]. I will protect [subscriber churn and content-complaint rate] and make a go/no-go decision after [6 weeks or N eligible sessions, whichever is later].
+> Based on **assumed** qualitative evidence (to be replaced with interview findings: 5–8 quality-seeking subscribers, see `02-discovery/interview-guide.md`), I believe that a curated Spotlight row answering "what's worth my evening?" for quality-seeking subscribers will result in more sessions ending in a play, as measured by a **10% (ASSUMED)** relative increase in browse-to-play conversion: the share of sessions with a title started within 5 minutes of opening the app. I will protect subscriber churn and content complaint rate, and make a go/no-go decision after **6 weeks or the sample-size target (ASSUMED), whichever is later**.
 
 ### Why this hypothesis (from Module 1)
 
@@ -13,39 +13,39 @@
 - **Business risk:** Quality-seeking subscribers are our most loyal and most vocal group, and they are already curating off-platform. (`problem-hook.md`, §4)
 - **Value proposition:** Spotlight tells you what's worth your evening, so you never have to leave the app to decide. (`problem-hook.md`, §5)
 
-### Assumptions to test (the hypothesis is only as good as these)
+### Assumptions to test
 
 | # | Assumption | How we'll know | Status |
 |---|---|---|---|
-| A1 | Quality-seeking viewers exist as a distinct, identifiable segment | [Segment definition + size from our data] | Unvalidated |
-| A2 | They leave because of choice overload, not lack of content | [Exit-survey or session-log analysis] | Unvalidated |
-| A3 | Curation from us would be trusted over their current off-platform sources | [Survey or prototype test] | Unvalidated |
-| A4 | Faster decisions lead to more retention, not just more clicks | [Cohort comparison of play-starters vs. non-starters] | Unvalidated |
+| A1 | Quality-seeking viewers form a distinct, identifiable segment | Interview screener + segment definition from logs | ASSUMED, unvalidated |
+| A2 | They leave because of choice overload, not lack of content | Interview questions on exits; session analysis | ASSUMED, unvalidated |
+| A3 | A curated pick from us would be trusted over their current off-platform sources | Interview + Spotlight holdout | ASSUMED, unvalidated |
+| A4 | Faster decisions lead to more retention, not just more clicks | Cohort comparison of play-starters vs. non-starters | ASSUMED, unvalidated |
 
 ## Success metrics
 
 | Metric | Type | Definition | Target | Why it matters |
 |---|---|---|---|---|
-| Browse-to-play conversion (segment) | North star | % of quality-seeker sessions with a title started within 5 min of opening | +[X]% vs. baseline | Measures whether the curation actually shortens the decision. |
-| Time to first play | Leading indicator | Median seconds from app open to play start, quality-seeker segment | −[X]% vs. baseline | Early signal that the moment of misery is shrinking. |
-| Spotlight engagement | Leading indicator | % of eligible sessions where a Spotlight title is opened | [X]% | Tells us whether the surface is seen and believed in before we measure outcomes. |
-| Subscriber churn (segment) | Guardrail | Monthly churn of quality-seeker subscribers, exposed vs. holdout | No increase; [X]% max | The business risk we are trying to reduce. We must not trade it for clicks. |
-| Content complaint rate | Guardrail | Complaints or "not interested" actions per 1,000 Spotlight impressions | ≤ [X] | Catches curation that feels pushy, off-brand, or wrong. |
+| Browse-to-play conversion (segment) | North star | % of quality-seeker sessions with a title started within 5 min of opening | +10% relative (ASSUMED) | Measures whether curation shortens the decision. |
+| Time to first play | Leading indicator | Median seconds from app open to play start, segment | −15% (ASSUMED) | Early signal the moment of misery is shrinking. |
+| Spotlight engagement | Leading indicator | % of eligible sessions where a Spotlight title is opened | 20% (ASSUMED) | Shows the surface is seen before outcomes are measured. |
+| Subscriber churn (segment) | Guardrail | Monthly churn, exposed vs. holdout | No increase; max +0.5 pt (ASSUMED) | The business risk we are trying to reduce. |
+| Content complaint rate | Guardrail | Complaints or "not interested" actions per 1,000 Spotlight impressions | ≤ 5 (ASSUMED) | Catches curation that feels pushy or wrong. |
 
-**Notes on measurement**
+**Measurement notes**
 
-- **Baseline first.** Pull at least [4] weeks of pre-launch data for the segment before any test starts. Targets are placeholders until that baseline exists.
-- **Holdout.** Keep [10]% of eligible users without Spotlight so we can compare against them.
-- **Segment definition.** "Quality-seeking" must be defined from behaviour we can log, not from a persona label. The definition above is a placeholder.
+- **Baseline first.** Pull four weeks of pre-launch segment data before testing. Every target above is a placeholder until that baseline exists.
+- **Holdout.** 10% of eligible users stay on the current home screen for comparison.
+- **Segment definition (ASSUMED):** subscribers who open the app at least 3 times a week and start fewer than 1 title per week. Confirm against logs.
 
 ## Decision rule
 
 - **Go:** North-star target met, and guardrails hold for the full decision window.
-- **Iterate:** Leading indicators move but the north star doesn't. Revisit the curation logic or surface placement.
-- **No-go:** Neither the north star nor the leading indicators move, or any guardrail breaks.
+- **Iterate:** Leading indicators move but the north star doesn't. Revisit curation logic or placement.
+- **No-go:** Neither the north star nor the leading indicators move, or any guardrail breaches its limit.
 
-## Open questions for you
+## Open questions
 
-1. Do we have subscriber-level data to define the segment, or does it need a proxy?
+1. Can we define the segment from logs, or does it need a proxy?
 2. What is the real baseline for browse-to-play today?
-3. Is a 10% holdout acceptable for the business, given the revenue at stake?
+3. Is a 10% holdout acceptable for the business?

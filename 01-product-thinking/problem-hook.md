@@ -27,13 +27,15 @@ Spotlight tells you what’s worth your evening, so you never have to leave the 
 
 | Question | Your answer |
 |---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _(not filled in)_ |
-| Is the moment of misery systemic, or just an edge case? | _(not filled in)_ |
-| Does the value proposition actually remove the obstacle? | _(not filled in)_ |
+| Is the business risk high-stakes enough to justify a new initiative? | Assumed yes: the risk is losing loyal, vocal subscribers. Needs churn data by segment to confirm. |
+| Is the moment of misery systemic, or just an edge case? | Assumed systemic: a 15,000-title catalogue affects every browsing session. Needs session or survey data to confirm how often it happens. |
+| Does the value proposition actually remove the obstacle? | Partly: a curated pick shortens the decision but doesn't remove the choice. Test it in the Spotlight holdout. |
 
-## 7. Finalized hypothesis _(complete in Module 3)_
+## 7. Finalized hypothesis
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+> Assumed (no research yet): I believe that a curated Spotlight row for quality-seeking subscribers will result in more sessions ending in a play, as measured by a 10% relative lift in browse-to-play conversion. I will protect subscriber churn and content complaint rate, and make a go/no-go decision after 6 weeks or the sample-size target, whichever is later.
+
+_Status: ASSUMED. Replace the evidence basis after the interviews in `02-discovery/interview-guide.md`._
 
 ## Link to full artifact
 
